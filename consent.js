@@ -24,16 +24,16 @@
   var sv = (document.documentElement.lang || "").toLowerCase().indexOf("sv") === 0;
   var T = sv ? {
     label: "Cookieinställningar",
-    title: "Får vi använda Google Analytics?",
-    body: "Med ditt samtycke sätter Google Analytics cookies som visar vilka sidor som läses, så att vi vet vad vi ska skriva härnäst. Inget laddas från Google om du inte godkänner. Du kan ändra dig när som helst via ”Cookieinställningar” längst ned på varje sida.",
+    title: "Får vi se vilka sidor som läses?",
+    body: "Om du godkänner visar Google Analytics oss vilka sidor som läses. Då vet vi vad vi ska skriva härnäst. Inga annonser följer dig härifrån. Du kan ändra dig under ”Cookieinställningar” längst ned på varje sida.",
     accept: "Godkänn",
     decline: "Neka",
     privacy: "Integritetspolicy",
     current: { granted: "Ditt nuvarande val: godkänt.", denied: "Ditt nuvarande val: nekat." }
   } : {
     label: "Cookie settings",
-    title: "Can we use Google Analytics?",
-    body: "With your consent, Google Analytics sets cookies that show which pages get read, so we know what to write next. Nothing is loaded from Google unless you accept. You can change your mind any time with “Cookie settings” at the bottom of every page.",
+    title: "Can we see which pages get read?",
+    body: "If you accept, Google Analytics shows us which pages get read. That tells us what to write next. No ads will follow you from here. You can change your mind under “Cookie settings” at the bottom of every page.",
     accept: "Accept",
     decline: "Decline",
     privacy: "Privacy policy",
